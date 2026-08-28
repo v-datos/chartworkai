@@ -119,6 +119,9 @@ An unlinked decision file is a compliance failure.
 - **Fill in the PR template** (`.github/PULL_REQUEST_TEMPLATE.md`), including the verification
   commands you actually ran.
 - Write commit subjects in the imperative mood and keep them under ~72 characters.
+- **No assistant co-author trailers.** Don't add `Co-Authored-By:` lines for an AI assistant.
+  Attribution belongs to the person who reviewed and submitted the change; an assistant trailer
+  registers tooling as a repository contributor.
 
 ## Code style
 
